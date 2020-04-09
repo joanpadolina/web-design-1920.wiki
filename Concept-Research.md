@@ -1,5 +1,6 @@
 # Table of Content
-1.[Concept](#concept)
+
+1. [Concept](#concept)
 2. [Yoga](#yoga)
 3. [Yoga experiment](#yoga-experiment)
 4. [Conclusion](#conclusion)
@@ -26,3 +27,7 @@ First thing that came across are, indeed, the amount of talking through the vide
 
 During the session there was no real indication for how long you’re doing the positions! This way if you missed the first part then you need to guess when she will do another position.
 
+
+## Yoga experiment
+
+## Conclusion
