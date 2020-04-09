@@ -30,4 +30,5 @@ Semantic HTML works wonders especially for the user who are deaf. People who are
 ### Source
 
 [what is cc](https://www.nidcd.nih.gov/health/captions-deaf-and-hard-hearing-viewers)
+
 [Sounding out the web](https://developer.paciellogroup.com/blog/2017/03/sounding-out-the-web-accessibility-for-deaf-and-hard-of-hearing-people-part-2/)
