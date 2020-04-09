@@ -3,7 +3,7 @@
 
 Dear readers,
 
-If you're reading this, it means you're interested in the full documentation of this project. Well, you're either hella bored or someone who need to be grading me. 
+If you're reading this, it means you're interested in the full documentation of this project. Well, you're either hella bored or someone who has to be grade me. 
 
 Anyhow, without further ado, this is how the documentation is set.
 
