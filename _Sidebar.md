@@ -2,7 +2,12 @@
 
 ## Research
 1. [Closed Captions](https://github.com/joanpadolina/web-design-1920/wiki/Closed-Captions)
-2. [Concept](https://github.com/joanpadolina/web-design-1920/wiki/Concept-Research)
+2. [Concept Yoga](https://github.com/joanpadolina/web-design-1920/wiki/Concept-Research)
+
+## Iterations
+1. [First Concept]()
+2. [Second Concept]()
+3. [Final Concept]()
 
 ## Meetings
 1. [First meeting]()
