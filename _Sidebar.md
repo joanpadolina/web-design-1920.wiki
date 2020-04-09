@@ -5,7 +5,7 @@
 2. [Concept Yoga](https://github.com/joanpadolina/web-design-1920/wiki/Concept-Research)
 
 ## Iterations
-1. [First Concept]()
+1. [First Concept](https://github.com/joanpadolina/web-design-1920/wiki/First-concept)
 2. [Second Concept]()
 3. [Final Concept]()
 
