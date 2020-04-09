@@ -10,6 +10,6 @@
 3. [Final Concept]()
 
 ## Meetings
-1. [First meeting]()
+1. [First meeting](https://github.com/joanpadolina/web-design-1920/wiki/First-meeting)
 2. [Second meeting]()
 3. [Third meeting]()
