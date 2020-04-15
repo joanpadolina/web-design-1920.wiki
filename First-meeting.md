@@ -20,3 +20,7 @@ Some feedback I've gotten for the first concept is:
 * There has to be a hierarchy between text and video. Not to distracting 
 * Look for a Belgium show with Jeroen Maus // Dagelijkse Kost
 
+## Conclusion
+
+Before knowing who the user is, the concept has been focusing on cooking. After talking to the user it ended up with other clips she watches on youtube. Which will update the concept a little. In overall, it's the same concept. 
+
