@@ -6,7 +6,7 @@
 
 ## Iterations
 1. [First Concept](https://github.com/joanpadolina/web-design-1920/wiki/First-concept)
-2. [Second Concept]()
+2. [Second Concept](https://github.com/joanpadolina/web-design-1920/wiki/Second-concept)
 3. [Final Concept]()
 
 ## Meetings
