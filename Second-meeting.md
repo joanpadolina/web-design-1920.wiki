@@ -2,7 +2,7 @@
 
 ## Concept Yoga Feedback
 
-## [Read about the Yoga Concept](https://github.com/joanpadolina/web-design-1920/wiki/Second-concept)
+### [Read about the Yoga Concept](https://github.com/joanpadolina/web-design-1920/wiki/Second-concept)
 
 ![prototype](https://i.imgur.com/VGea2Fv.png)
 
