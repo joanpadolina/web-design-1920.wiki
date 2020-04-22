@@ -7,6 +7,7 @@ After working on the feedback from last week, the main goal was to create a more
 Her feedback was mainly think of a way to exaggerate the closed captions when the person is talking. Because the focus is at the clip right now, the CC has been set to the side.
 
 * Lines
+
 In the clip you'll see a blue line which animates back and forth. This made Marie think you have to repeat this position which wasn't the case.
 To remove this feeling the best way is to play the animation once.
 ![IMGUR](https://imgur.com/hFVv08y.png)
