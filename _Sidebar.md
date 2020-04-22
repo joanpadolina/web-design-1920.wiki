@@ -7,7 +7,7 @@
 ## Meetings
 1. [First meeting](https://github.com/joanpadolina/web-design-1920/wiki/First-meeting)
 2. [Second meeting](https://github.com/joanpadolina/web-design-1920/wiki/Second-meeting)
-3. [Third meeting]()
+3. [Third meeting](https://github.com/joanpadolina/web-design-1920/wiki/Third-Meeting)
 
 ## Iterations
 1. [First Concept](https://github.com/joanpadolina/web-design-1920/wiki/First-concept)
