@@ -14,4 +14,4 @@
 2. [Second Concept](https://github.com/joanpadolina/web-design-1920/wiki/Second-concept)
 3. [Final Concept]()
 
-## [Reflection]()
+## 🌵 [Reflection](https://github.com/joanpadolina/web-design-1920/wiki/Reflection)
