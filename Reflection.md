@@ -15,6 +15,14 @@ Captioning a video is a lot of dull work. Adding fun things would be icing on th
 
 ## What could we do better next time?
 
+* Interaction
+
 For the product that is personalised for Marie, I could have added more thing for her to interact. Because only giving a closed caption was not enough, it looked like. And seeing other user test, I was missing the joy of testing, why things are on there. 
 
-We need to understand or have a better grip on the situation. Because she had three to four people talking to her, this is just to overwhelming. But when we were talking even faster or don't take break to wait, then it is just to hard to understand. She did the best she could, and I had the feeling that as a designer or pitching products, we could have been more understanding.
+* Communication
+
+We need to understand or have a better grip on the situation. Because she had three to four people talking to her, this is just too overwhelming. But when we were talking even faster or don't take break to wait, then it is just too hard to understand. She did the best she could, and I had the feeling that as a designer or pitching products, we could have been more understanding.
+
+* Feedback from students
+
+Lastly, maybe the one that would help a lot is, receiving feedback from other students. We often live in our own bubble where we feel safe and do our own things. But I've noticed that after some time the inspiration and creativity looses after a while. This is when we're on a call with the user. The product are not improving or thing don't get the feedback they were hoping. But the user is just one person. She has to watch every modification or product from dozens of students. After a while she is out of feedback to give. And the product wouldn't get any better. We are questioning only her point of view and that's what we are working on. But to add some thing that out of the box would need feedback from other designers. The ones that don't necessarily has to do with the case. Get a point of view from someone outside the case, outside the group.  
