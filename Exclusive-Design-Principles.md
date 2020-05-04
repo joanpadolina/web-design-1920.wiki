@@ -29,3 +29,8 @@ Since the concept for captioning Yoga has been set, I've tried to focus on these
 ## Add nonsense
 
 For the nonsense, I tried giving instruction through some animation. Which was a breathing bubble she could he as an indication that the instructor has said to breathe in and out.
+This was an easy way to show her that, some parts of the session needs to be focused on the breathing.
+
+For another nonsense I've tried to caption the way the instructor said certain things. I've accentuate some words like `stretch` or `down`
+
+## [See the final changes](https://github.com/joanpadolina/web-design-1920/wiki/Third-Concept) 
