@@ -30,4 +30,21 @@ During the session there was no real indication for how long you’re doing the 
 
 ## Yoga experiment
 
+![experiment](https://i.imgur.com/n1HicdP.jpg)
+
+Sooo.. I tried Yoga for the first time and without sounds. I was dependent on the captions and had to read everything to get the concept how this all works.
+
+Keep in mind, I've never done yoga. NEVER.
+
+So the findings I've had, by just reading to captions, which I've mentioned here above, are even worse when doing yoga. Because there were no sounds, I was constantly reading the captions and mimicking what the person was doing. The only reason for me to close my eyes, are just for blinking. 
+
+It didn't felt really calming for me because, I was reading how to breath and when my last deep breath should be. I see the the instructor closing her eyes when breathing, and I've tried this but the position changed. 
+
+But after doing this morning routine, I did stretch my neck that it kinda hurts. Yeah, I'm way to stiff for this.
+
 ## Conclusion
+
+There are tons of things that are bad if you're doing Yoga and you can't hear anything what she is doing. The captions are small, but in my case I had to record myself doing it, so it's wasn't full screen. 
+But in this clip alone there were soooo much talking about everything. So you never know when she is explaining you what have to do. 
+I've find it hard to follow steps of positions because of the reading. But I was also missing the point of why Yoga is good for you.
+
