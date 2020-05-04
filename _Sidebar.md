@@ -3,6 +3,7 @@
 ## Research
 1. [Closed Captions](https://github.com/joanpadolina/web-design-1920/wiki/Closed-Captions)
 2. [Concept Yoga](https://github.com/joanpadolina/web-design-1920/wiki/Concept-Research)
+3. [Exclusive design pricinples](https://github.com/joanpadolina/web-design-1920/wiki/Exclusive-Design-Principles)
 
 ## Meetings
 1. [First meeting / Marie Driessche](https://github.com/joanpadolina/web-design-1920/wiki/First-meeting)
@@ -12,6 +13,6 @@
 ## Iterations
 1. [First Concept](https://github.com/joanpadolina/web-design-1920/wiki/First-concept)
 2. [Second Concept](https://github.com/joanpadolina/web-design-1920/wiki/Second-concept)
-3. [Final Concept]()
+3. [Final Concept](https://github.com/joanpadolina/web-design-1920/wiki/Third-Concept)
 
 ## 🌵 [Reflection](https://github.com/joanpadolina/web-design-1920/wiki/Reflection)
