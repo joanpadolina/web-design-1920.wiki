@@ -2,7 +2,7 @@
 
 ## Research
 1. [Closed Captions](https://github.com/joanpadolina/web-design-1920/wiki/Closed-Captions)
-2. [Concept Yoga](https://github.com/joanpadolina/web-design-1920/wiki/Concept-Research)
+2. [Concept Yoga and experiment](https://github.com/joanpadolina/web-design-1920/wiki/Concept-Research)
 3. [Exclusive design pricinples](https://github.com/joanpadolina/web-design-1920/wiki/Exclusive-Design-Principles)
 
 ## Meetings
