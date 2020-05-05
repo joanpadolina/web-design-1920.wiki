@@ -27,6 +27,8 @@ For Yoga there were some key point to add in the design. Those are:
 
 Since the concept for captioning Yoga has been set, I've tried to focus on these two things. And ask multiple time if these are the things she wants and expect to see.
 
+Marie self agreed with this, because she too, thought this was important to show.
+
 ## Add nonsense
 ![Imgur](https://i.imgur.com/fxuV8U8.jpg)
 For the nonsense, I tried giving instruction through some animation. Which was a breathing bubble she could he as an indication that the instructor has said to breathe in and out.
