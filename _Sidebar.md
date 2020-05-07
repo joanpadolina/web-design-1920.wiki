@@ -4,7 +4,7 @@
 1. [Closed Captions](https://github.com/joanpadolina/web-design-1920/wiki/Closed-Captions)
 2. [Concept Yoga and experiment](https://github.com/joanpadolina/web-design-1920/wiki/Concept-Research)
 
-## Design
+## For the user
 1. [Exclusive design principles](https://github.com/joanpadolina/web-design-1920/wiki/Exclusive-Design-Principles)
 2. [User scenario](https://github.com/joanpadolina/web-design-1920/wiki/User-scenario)
 
