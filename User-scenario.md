@@ -1,0 +1,4 @@
+Marie is a designer, who spends a lot of her time behind her computer. Because of her work at the VPRO she can be overworked sometimes. A lot of time will be spend on designing, or being up-to-date with new crafts or even reading news she likes. She also spends some time teaching and giving feedback to students from the HVA. So her schedule is rather tight from morning till dinner.
+
+To start the day, Marie likes do Yoga from time to time. This gives her less sore muscles and a good boost to start the day. But she find it hard to follow because most of the clips she sees, has a lot of talking. 
+She wants to start her day, without reading unnecessary things and go on with her Yoga.
