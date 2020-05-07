@@ -3,7 +3,10 @@
 ## Research
 1. [Closed Captions](https://github.com/joanpadolina/web-design-1920/wiki/Closed-Captions)
 2. [Concept Yoga and experiment](https://github.com/joanpadolina/web-design-1920/wiki/Concept-Research)
-3. [Exclusive design pricinples](https://github.com/joanpadolina/web-design-1920/wiki/Exclusive-Design-Principles)
+
+## Design
+1. [Exclusive design principles](https://github.com/joanpadolina/web-design-1920/wiki/Exclusive-Design-Principles)
+2. [User scenario](https://github.com/joanpadolina/web-design-1920/wiki/User-scenario)
 
 ## Meetings
 1. [First meeting / Marie Driessche](https://github.com/joanpadolina/web-design-1920/wiki/First-meeting)
