@@ -5,9 +5,10 @@
 2. [Concept Yoga and experiment](https://github.com/joanpadolina/web-design-1920/wiki/Concept-Research)
 
 ## For the user
-1. [Exclusive design principles](https://github.com/joanpadolina/web-design-1920/wiki/Exclusive-Design-Principles)
-2. [User scenario](https://github.com/joanpadolina/web-design-1920/wiki/User-scenario)
-3. [Testplan](https://github.com/joanpadolina/web-design-1920/wiki/Testplan)
+1. [User scenario](https://github.com/joanpadolina/web-design-1920/wiki/User-scenario)
+2. [Testplan](https://github.com/joanpadolina/web-design-1920/wiki/Testplan)
+3. [Exclusive design principles](https://github.com/joanpadolina/web-design-1920/wiki/Exclusive-Design-Principles)
+
 
 ## Meetings
 1. [First meeting / Marie Driessche](https://github.com/joanpadolina/web-design-1920/wiki/First-meeting)
