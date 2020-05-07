@@ -7,6 +7,7 @@
 ## For the user
 1. [Exclusive design principles](https://github.com/joanpadolina/web-design-1920/wiki/Exclusive-Design-Principles)
 2. [User scenario](https://github.com/joanpadolina/web-design-1920/wiki/User-scenario)
+3. [Testplan](https://github.com/joanpadolina/web-design-1920/wiki/Testplan)
 
 ## Meetings
 1. [First meeting / Marie Driessche](https://github.com/joanpadolina/web-design-1920/wiki/First-meeting)
